@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            color: rgb(122, 122, 214);
+            font-size: 70px;
+        }
+    </style>
+    <script>
+        //compile time error
+        // console.log(1; //syntax error
+
+        //runtime error
+        // console.log(x);//referance error
+
+        try{
+            console.log(x);
+
+        }
+catch(e){
+
+    //define karte hai ,ki yahan error ke sath kya karna hai
+    console.log("i am in the catch block");
+    console.log("your error is here",e)
+}
+finally{
+    //this will run everytime
+    console.log("i will run everytime ");
+}
+</script>
+
+</head>
+<body>
+    <p>Error Handling In JavaScript</p>
+</body>
+</html>

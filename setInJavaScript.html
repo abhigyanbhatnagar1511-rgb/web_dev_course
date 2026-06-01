@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            color: rgb(98, 98, 183);
+            font-size: 60px;
+        }
+    </style>
+    <script>
+        class human{
+            //properties
+            age=13;//public {can be access outside of a class}
+            #wt=80;//private{can not be access outside of a class}
+            ht=180;
+
+
+            //behaviour
+            walking(){
+                console.log("i am walking",this.#wt)
+            }
+            running(){
+                console.log("i am running")
+            }
+            get fectchweight(){
+                return this.#wt;
+            }
+            constructor(newAge,newHeight){
+                this.age=newAge;
+                this.ht=newHeight;
+            }
+        }
+        let obj = new human(46,180);
+        console.log(obj.age);
+        console.log(obj.ht);
+        console.log(obj.fectchweight)
+    </script>
+</head>
+<body>
+    <p>CLASSES, GET/SET METHOD IN JAVAScript</p>
+
+</body>
+</html>

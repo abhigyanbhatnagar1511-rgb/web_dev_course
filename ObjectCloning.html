@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            color: rgb(133, 133, 206);
+            font-size: 70px;
+        }
+    </style>
+    <script>
+        let src={
+            age:12,
+            wt:60,
+            ht:180
+        }
+        console.log(src);//objects are dynamic in nature;
+        src.color="white";
+        console.log(src);
+
+        //object cloning in javascript
+        console.log("source object ", src);
+        src.age=70;
+        let dest = {...src};
+        
+        console.log("destination object ", dest);
+
+    </script>
+</head>
+<body>
+    <p>Object cloning in JavaScript</p>
+</body>
+</html>

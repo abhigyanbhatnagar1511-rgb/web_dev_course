@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100vw;
+            height: 100vh;
+            background-color: rgb(138, 99, 221);
+            border:solid 4px black;
+        }
+        .box{
+            background-color: blue;
+            width: 350px;
+            height: 80px;
+            border-radius: 10px;
+            margin: 10px;
+            border: 5px solid black;
+            position: relative;
+            /* animation-name: RightMovement;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-delay: 2s;
+            animation-timing-function: linear; */
+            animation-direction: alternate;
+            animation: RightMovement 5s ease-in-out 2s infinite none;
+        }
+        
+         .box2{
+            background-color: blue;
+            width: 350px;
+            height: 80px;
+            border-radius: 10px;
+            margin: 10px;
+            border: 5px solid black;
+            position: relative;
+            animation-direction: alternate;
+            animation: LeftMovement 5s ease-in-out infinite none;
+        }
+        @keyframes RightMovement {
+            from{
+                top: 0;
+                left: 0;
+
+            }
+            to{
+                top: 0;
+                left: 1000px;
+            }
+            
+        }
+        @keyframes LeftMovement {
+            from{
+                top: 400px;
+                left: 1300px;
+            }
+            to{
+                bottom: 600px;
+                left: 0px;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">Hello Ji!!!</div>
+        <div class="box2">Hello Ji!!!</div>
+
+    </div>
+</body>
+</html>
